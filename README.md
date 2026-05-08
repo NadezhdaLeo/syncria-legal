@@ -2,7 +2,7 @@
 
 **Effective:** May 4, 2026
 **Developer:** Nadezhda Leonova, publishing as Syncria
-**Contact:** [nadezhdaleonova9@gmail.com](mailto:nadezhdaleonova9@gmail.com)
+**Contact:** [syncria.jbidmj@bumpmail.io](mailto:syncria.jbidmj@bumpmail.io)
 
 This Privacy Policy applies to all apps published by Syncria. The summary, common practices, and your rights described below cover every Syncria app. Any practices that differ between apps are listed under **Per-App Specifics**.
 
@@ -94,4 +94,4 @@ You will see any change before it takes effect.
 
 ## Contact
 
-Questions or concerns about this policy or data practices in any Syncria app: **[nadezhdaleonova9@gmail.com](mailto:nadezhdaleonova9@gmail.com)**
+Questions or concerns about this policy or data practices in any Syncria app: **[syncria.jbidmj@bumpmail.io](mailto:syncria.jbidmj@bumpmail.io)**
