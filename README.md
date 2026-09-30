@@ -1,6 +1,7 @@
 # Privacy Policy — Syncria
 
 **Effective:** May 4, 2026
+**Last updated:** September 30, 2026 (added Cadence)
 **Developer:** Nadezhda Leonova, publishing as Syncria
 **Contact:** [syncria.jbidmj@bumpmail.io](mailto:syncria.jbidmj@bumpmail.io)
 
@@ -9,8 +10,9 @@ This Privacy Policy applies to all apps published by Syncria. The summary, commo
 ## Apps Covered
 
 - **Angel Numbers** (`com.syncria.angelnumbers`) — synchronicity-number journal, launched May 2026
+- **Cadence** (`com.syncria.cadence`) — monthly wheel-of-life reflection journal, 2026
 
-Future Syncria apps will be added to this list when they launch. If you are reading this policy because of a specific Syncria app and you do not see it listed above, that means the app is not yet live and this policy does not yet apply to it.
+Future Syncria apps will be added to this list before they are released.
 
 ## Summary
 
@@ -30,7 +32,7 @@ Across all Syncria apps, we do not collect, and we do not have access to:
 - Device identifiers
 - Crash reports beyond Apple's automatic anonymized reporting (which is governed by Apple's privacy policy, not ours)
 
-Our apps contain no analytics SDK, no advertising SDK, and no third-party trackers. The only outbound network access is to Apple's StoreKit servers, exclusively to verify subscription status — and Apple's framework handles that call without exposing any of your information to us.
+Our apps contain no analytics SDK, no advertising SDK, and no third-party trackers. In apps that offer subscriptions, the only outbound network access is to Apple's StoreKit servers, exclusively to verify subscription status — and Apple's framework handles that call without exposing any of your information to us. Apps without subscriptions (currently Cadence) make no network requests at all.
 
 ## Common Practices Across All Syncria Apps
 
@@ -81,6 +83,24 @@ If you are an EU resident and want this stated formally: under GDPR Article 4(2)
 **Subscriptions:** Premium ($2.99/month or $19.99/year, with a 7-day free trial for first-time subscribers). Free tier limits journal history to the last 3 months.
 
 **Beyond what's listed in Common Practices, Angel Numbers does not collect or transmit any additional data.**
+
+### Cadence (`com.syncria.cadence`)
+
+**Data stored on your device:**
+
+- Monthly ratings: the life area, the rating (1–10), the date, and an optional text note
+- Reminder settings: day of the month and time
+- App preferences: theme, color palette, language, onboarding completion state
+
+**Storage location:** SQLite database in the app's Application Support directory, plus iOS `UserDefaults` for preferences.
+
+**Reminders:** local notifications scheduled on your iPhone by iOS. There is no push server; you can turn them off in iOS Settings → Notifications → Cadence.
+
+**Sharing:** when you tap Share on a month, Cadence opens the standard iOS share sheet with a plain-text summary. You choose where it goes (Messages, Mail, Notes, Files, etc.); nothing is sent to us.
+
+**Subscriptions:** none. Cadence is free, has no in-app purchases, and makes no network requests.
+
+**Beyond what's listed in Common Practices, Cadence does not collect or transmit any data.**
 
 ## Changes to This Policy
 
